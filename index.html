@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — VoiSi</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #1a1a1a;
+      background: #f9f9f9;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    header {
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+    header p {
+      margin-top: 8px;
+      color: #666;
+      font-size: 14px;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .lang-switch button {
+      padding: 6px 16px;
+      border: 1.5px solid #4f46e5;
+      border-radius: 20px;
+      background: transparent;
+      color: #4f46e5;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lang-switch button.active {
+      background: #4f46e5;
+      color: #fff;
+    }
+    .lang-switch button:hover:not(.active) {
+      background: #eef2ff;
+    }
+    .section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+    }
+    .section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #4f46e5;
+      margin-bottom: 10px;
+    }
+    .section p {
+      color: #333;
+      font-size: 15px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: #999;
+    }
+    footer a {
+      color: #4f46e5;
+      text-decoration: none;
+    }
+    [lang-content] { display: none; }
+    [lang-content].visible { display: block; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>VoiSi</h1>
+    <p id="subtitle-fr">Politique de confidentialité · Dernière mise à jour : juin 2025</p>
+    <p id="subtitle-en" style="display:none">Privacy Policy · Last updated: June 2025</p>
+    <div class="lang-switch">
+      <button id="btn-fr" class="active" onclick="setLang('fr')">Français</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <!-- FRENCH -->
+  <div id="content-fr">
+    <div class="section">
+      <h2>1. Qui sommes-nous</h2>
+      <p>VoiSi est une application mobile de voisinage développée à titre personnel par Mehdi Ferchichi (ferchichimehdi1301@gmail.com). Elle permet aux habitants d'un même quartier d'échanger des services, des objets et des informations.</p>
+    </div>
+    <div class="section">
+      <h2>2. Données collectées</h2>
+      <p>Nous collectons : votre adresse e-mail (via Firebase Auth), un nom d'affichage, une localisation approximative (flouée à ±500 m), les annonces que vous publiez, vos conversations avec d'autres utilisateurs, et les tokens de notification push.</p>
+    </div>
+    <div class="section">
+      <h2>3. Utilisation des données</h2>
+      <p>Vos données servent exclusivement à faire fonctionner l'application : afficher les annonces proches, permettre la messagerie entre voisins, et vous envoyer des notifications pertinentes. Aucune donnée n'est utilisée à des fins publicitaires.</p>
+    </div>
+    <div class="section">
+      <h2>4. Partage des données</h2>
+      <p>Vos données ne sont jamais vendues. Elles sont partagées uniquement avec Firebase (Google) pour le stockage et l'authentification, dans le strict cadre du fonctionnement de l'application. Votre adresse e-mail n'est pas visible des autres utilisateurs.</p>
+    </div>
+    <div class="section">
+      <h2>5. Conservation des données</h2>
+      <p>Vos données sont conservées tant que votre compte est actif. En cas de suppression du compte, l'intégralité de vos données (annonces, conversations, profil, notifications) est effacée de manière permanente et irréversible.</p>
+    </div>
+    <div class="section">
+      <h2>6. Vos droits (RGPD)</h2>
+      <p>Vous disposez d'un droit d'accès, de rectification, de suppression et de portabilité de vos données. Pour exercer ces droits, contactez-nous à ferchichimehdi1301@gmail.com. Vous pouvez également supprimer votre compte directement depuis l'application (Paramètres → Supprimer mon compte).</p>
+    </div>
+    <div class="section">
+      <h2>7. Cookies et traceurs</h2>
+      <p>L'application mobile n'utilise pas de cookies. Firebase peut utiliser des identifiants techniques internes à des fins de fiabilité et de sécurité, sans ciblage publicitaire.</p>
+    </div>
+    <div class="section">
+      <h2>8. Modifications</h2>
+      <p>Cette politique peut être mise à jour. En cas de modification substantielle, vous en serez informé via une notification dans l'application. La date de dernière mise à jour figure en haut de cette page.</p>
+    </div>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="content-en" style="display:none">
+    <div class="section">
+      <h2>1. Who we are</h2>
+      <p>VoiSi is a neighborhood mobile app developed independently by Mehdi Ferchichi (ferchichimehdi1301@gmail.com). It lets residents of the same neighborhood exchange services, items, and information.</p>
+    </div>
+    <div class="section">
+      <h2>2. Data collected</h2>
+      <p>We collect: your email address (via Firebase Auth), a display name, an approximate location (blurred to ±500 m), the listings you post, your conversations with other users, and push notification tokens.</p>
+    </div>
+    <div class="section">
+      <h2>3. Use of data</h2>
+      <p>Your data is used solely to operate the app: showing nearby listings, enabling messaging between neighbors, and sending you relevant notifications. No data is used for advertising purposes.</p>
+    </div>
+    <div class="section">
+      <h2>4. Data sharing</h2>
+      <p>Your data is never sold. It is shared only with Firebase (Google) for storage and authentication, strictly within the scope of the app's operation. Your email address is not visible to other users.</p>
+    </div>
+    <div class="section">
+      <h2>5. Data retention</h2>
+      <p>Your data is kept for as long as your account is active. When you delete your account, all your data (listings, conversations, profile, notifications) is permanently and irreversibly erased.</p>
+    </div>
+    <div class="section">
+      <h2>6. Your rights (GDPR)</h2>
+      <p>You have the right to access, correct, delete, and export your data. To exercise these rights, contact us at ferchichimehdi1301@gmail.com. You can also delete your account directly from the app (Settings → Delete my account).</p>
+    </div>
+    <div class="section">
+      <h2>7. Cookies and trackers</h2>
+      <p>The mobile app does not use cookies. Firebase may use internal technical identifiers for reliability and security purposes, without any advertising targeting.</p>
+    </div>
+    <div class="section">
+      <h2>8. Changes</h2>
+      <p>This policy may be updated. In case of substantial changes, you will be notified via an in-app notification. The date of last update appears at the top of this page.</p>
+    </div>
+  </div>
+
+  <footer>
+    Contact : <a href="mailto:ferchichimehdi1301@gmail.com">ferchichimehdi1301@gmail.com</a>
+  </footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('content-fr').style.display = lang === 'fr' ? 'block' : 'none';
+    document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('subtitle-fr').style.display = lang === 'fr' ? 'block' : 'none';
+    document.getElementById('subtitle-en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('btn-fr').className = lang === 'fr' ? 'active' : '';
+    document.getElementById('btn-en').className = lang === 'en' ? 'active' : '';
+  }
+</script>
+</body>
+</html>
